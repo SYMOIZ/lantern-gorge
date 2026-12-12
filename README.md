@@ -4,7 +4,7 @@ A one-button 3D arcade flyer: keep a paper lantern aloft through a moonlit gorge
 
 **Play it: https://lantern-gorge.vercel.app**
 
-![The lantern approaching the stone pillars](screenshots/desktop-gameplay.png)
+![Gameplay on the live site](screenshots/desktop-live.jpg)
 
 ## Features
 
@@ -33,7 +33,7 @@ Each pillar pair you clear scores a point. Touching a pillar or the river ends t
 | --- | --- | --- |
 | <img src="screenshots/mobile-menu.png" width="240" alt="Menu on a phone-sized screen"> | <img src="screenshots/mobile-gameplay.png" width="240" alt="Gameplay on a phone-sized screen"> | <img src="screenshots/mobile-game-over.png" width="240" alt="Game over on a phone-sized screen"> |
 
-Images were captured from the production build running in Google Chrome; phone images use mobile emulation.
+The top image was captured from the live site. The others come from the same production build in Google Chrome; phone images use mobile emulation.
 
 ## Technology
 
