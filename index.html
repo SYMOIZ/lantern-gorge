@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Lantern Gorge: guide a paper lantern through a moonlit gorge with one button." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><ellipse cx='16' cy='16' rx='11' ry='13' fill='%23ff8a3d'/><path d='M11 3h10M11 29h10' stroke='%233b2418' stroke-width='4'/></svg>" />
+  <title>Lantern Gorge</title>
+</head>
+<body>
+  <canvas id="game" aria-label="Night gorge"></canvas>
+  <div id="hud" hidden>
+    <button id="pause">Pause</button>
+    <b id="score">0</b>
+    <button id="mute">Sound on</button>
+    <span>Best <i id="best">0</i></span>
+    <p id="hint">Tap, click or press Space to lift</p>
+  </div>
+  <section id="menu" class="panel">
+    <h1>Lantern<br /><em>Gorge</em></h1>
+    <p>Keep your paper lantern aloft and slip between the stone pillars. The river speeds up as you go.</p>
+    <div class="swatches" role="group" aria-label="Lantern colour">
+      <button data-colour="#ff8a3d" aria-pressed="true" aria-label="Amber" style="background:#ff8a3d"></button>
+      <button data-colour="#ff5d8f" aria-pressed="false" aria-label="Rose" style="background:#ff5d8f"></button>
+      <button data-colour="#4fd6c4" aria-pressed="false" aria-label="Jade" style="background:#4fd6c4"></button>
+    </div>
+    <button id="play">Light it</button>
+    <p class="small">One button: tap, click, Space or Up. P pauses, M mutes.</p>
+  </section>
+  <section id="paused" class="panel" hidden>
+    <h2>Paused</h2>
+    <button id="resume">Resume</button>
+  </section>
+  <section id="over" class="panel" hidden>
+    <h2>Snuffed out</h2>
+    <p class="final" id="final">0</p>
+    <p id="summary"></p>
+    <button id="again">Relight</button>
+  </section>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
