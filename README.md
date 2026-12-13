@@ -1,39 +1,32 @@
 # Lantern Gorge
 
-A one-button 3D arcade flyer: keep a paper lantern aloft through a moonlit gorge. Desktop and phone, in the browser.
+Float a paper lantern through rock gates. Each level drifts faster with narrower openings. It runs in the browser on desktop and phone.
 
 **Play it: https://lantern-gorge.vercel.app**
 
-![Gameplay on the live site](screenshots/desktop-live.jpg)
+![Lantern Gorge gameplay](screenshots/desktop-play.png)
 
 ## Features
 
-- One-button flight with randomised openings
-- Speed rises and openings narrow as your score grows
-- Three lantern colours, pause, mute, best score saved in your browser
+- 20 levels, each faster or harder, with 1 to 3 stars
+- Clearing a level moves you straight to the next one, announced by a banner at the top
+- Three colour themes: one free, two unlocked with stars
+- Level map, pause, sound setting; progress saved in your browser
 - Art and sound generated in code, with no asset downloads
 
-## How to play
+## Controls
 
-| Action | Control |
-| --- | --- |
-| Lift | Tap, click, Space or Up arrow |
-| Pause | Pause button, P or Esc |
-| Mute | Sound button or M |
-
-Each pillar pair you clear scores a point. Touching a pillar or the river ends the run.
+| Touch / mouse | Keyboard | Pause |
+| --- | --- | --- |
+| Tap | Space or Up | P or Esc |
 
 ## Screenshots
 
-| Menu | Game over |
-| --- | --- |
-| ![Main menu](screenshots/desktop-menu.png) | ![Game over](screenshots/desktop-game-over.png) |
+| Home | Level map | Playing | Level up |
+| --- | --- | --- | --- |
+| <img src="screenshots/phone-home.png" width="200" alt="Home"> | <img src="screenshots/phone-levels.png" width="200" alt="Level map"> | <img src="screenshots/phone-play.png" width="200" alt="Playing"> | <img src="screenshots/phone-levelup.png" width="200" alt="Level up banner"> |
 
-| Phone menu | Phone gameplay | Phone game over |
-| --- | --- | --- |
-| <img src="screenshots/mobile-menu.png" width="240" alt="Menu on a phone-sized screen"> | <img src="screenshots/mobile-gameplay.png" width="240" alt="Gameplay on a phone-sized screen"> | <img src="screenshots/mobile-game-over.png" width="240" alt="Game over on a phone-sized screen"> |
-
-The top image was captured from the live site. The others come from the same production build in Google Chrome; phone images use mobile emulation.
+Captured from the production build in Google Chrome.
 
 ## Technology
 
@@ -53,17 +46,18 @@ npm run dev
 ## Test, build and deploy
 
 ```bash
-npm test          # flight and collision tests
+npm test          # rules, and that all 20 levels can be won
 npm run build     # output in dist/
 npm run preview   # serve the build locally
 ```
 
-Optional browser test (Python, Playwright, Google Chrome): `python3 tests/smoke.py http://localhost:4173`
+The optional browser test needs Python, Playwright and Google Chrome:
+`python3 tests/smoke.py http://localhost:4173`
 
-Deployment: connected to Vercel with the Vite preset; every push to `main` publishes. No environment variables.
+Deployment: the repository is connected to Vercel with the Vite preset, so every push to `main` publishes. No environment variables are needed.
 
 ## Credits and license
 
 Developed by Syed Moiz Musharraf with AI assistance (Claude).
 
-Copyright (c) 2026 Syed Moiz Musharraf. All rights reserved. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Copyright (c) 2026 Syed Moiz Musharraf. All rights reserved. See [LICENSE](LICENSE). Third-party software is listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
